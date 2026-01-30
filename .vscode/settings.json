@@ -4,5 +4,6 @@
     "editor.cursorWidth": 0,
     "editor.cursorSurroundingLines": 0,
     "editor.wrappingIndent": "same",
-    "editor.cursorStyle": "line-thin"
+    "editor.cursorStyle": "line-thin",
+    "liveServer.settings.port": 5501
 }
